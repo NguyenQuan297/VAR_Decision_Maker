@@ -1,0 +1,18 @@
+# Dataset SDK
+SoccerNet>=0.1.56
+
+# Config & utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+
+# Core ML
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+einops>=0.7.0
+
+# Video decoding — decord is 3-5x faster than opencv for random-access
+# frame sampling; opencv kept as a fallback for Windows environments
+# where decord wheels fail to install.
+decord>=0.6.0
+opencv-python>=4.8.0

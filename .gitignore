@@ -1,0 +1,39 @@
+# Dataset — never commit (NDA-protected)
+# Leading slash anchors to repo root so src/data/ is NOT ignored.
+/data/
+*.mkv
+*.mp4
+*.avi
+
+# Build artifacts (Colab bundles, etc.)
+*.zip
+
+# Env & secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyTorch checkpoints & experiment logs
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
